@@ -1,155 +1,181 @@
 [en-us]
 name = "HolyArrs"
 auth = "CoderLuii"
-descript = "Six apps to watch a show. Now it's one. HolyArrs is one self-hosted app for your shows, movies and music."
-release_note = "Bundles holyarrs v1.1.4 from official Docker Hub"
+descript = "All-in-one self-hosted media automation suite replacing Sonarr, Radarr, Lidarr, Bazarr, Prowlarr, and Seerr in a single lightweight container for TV shows, movies, music, subtitles, requests, and downloads."
+release_note = "Bundles HolyArrs v1.4.5 from official Docker Hub (hub.docker.com) image"
+important = "1. Runs as Docker container holyarrs-outkastm on port 6262 (UID/GID 1000:1000)<br/>2. Persistent config and media mounts (/config, /downloads, /movies, /tv, /music) are stored under the app's DockerAppData folder; grant UID/GID 1000:1000 read/write permissions on your media folders<br/>3. Open http://NAS_IP:6262 right away to create the owner account (no default password) and back up holyarrs.key"
 
 [de-de]
 name = "HolyArrs"
 auth = "CoderLuii"
-descript = "Sechs Apps, um eine Serie zu schauen. Jetzt ist es eine. HolyArrs ist eine selbstgehostete App für deine Serien, Filme und Musik."
-release_note = "Enthält holyarrs v1.1.4 vom offiziellen Docker Hub"
+descript = "All-in-One selbstgehostete Medien-Automatisierungssuite, die Sonarr, Radarr, Lidarr, Bazarr, Prowlarr und Seerr in einem schlanken Container für Serien, Filme, Musik, Untertitel, Anfragen und Downloads vereint."
+release_note = "Enthält HolyArrs v1.4.5 vom offiziellen Docker Hub (hub.docker.com) Image"
+important = "1. Läuft als Docker-Container holyarrs-outkastm auf Port 6262 (UID/GID 1000:1000)<br/>2. Dauerhafte Konfiguration und Medien-Mounts (/config, /downloads, /movies, /tv, /music) werden im DockerAppData-Ordner der App gespeichert; geben Sie UID/GID 1000:1000 Lese-/Schreibrechte für Ihre Medienordner<br/>3. Öffnen Sie sofort http://NAS_IP:6262, um das Eigentümer-Konto anzulegen (kein Standardpasswort), und sichern Sie holyarrs.key"
 
 [es-es]
 name = "HolyArrs"
 auth = "CoderLuii"
-descript = "Seis aplicaciones para ver una serie. Ahora es solo una. HolyArrs es una aplicación autoalojada para tus series, películas y música."
-release_note = "Incluye holyarrs v1.1.4 desde Docker Hub oficial"
+descript = "Suite todo en uno de automatización multimedia autoalojada que reemplaza a Sonarr, Radarr, Lidarr, Bazarr, Prowlarr y Seerr en un solo contenedor ligero para series, películas, música, subtítulos, solicitudes y descargas."
+release_note = "Incluye HolyArrs v1.4.5 desde la imagen oficial de Docker Hub (hub.docker.com)"
+important = "1. Se ejecuta como contenedor Docker holyarrs-outkastm en el puerto 6262 (UID/GID 1000:1000)<br/>2. La configuración y los montajes multimedia persistentes (/config, /downloads, /movies, /tv, /music) se guardan en la carpeta DockerAppData de la app; conceda permisos de lectura/escritura a UID/GID 1000:1000<br/>3. Abra http://NAS_IP:6262 de inmediato para crear la cuenta de propietario (sin contraseña predeterminada) y haga copia de seguridad de holyarrs.key"
 
 [fr-fr]
 name = "HolyArrs"
 auth = "CoderLuii"
-descript = "Six applications pour regarder une série. Maintenant, il n'y en a plus qu'une. HolyArrs est une application auto-hébergée pour vos séries, films et musiques."
-release_note = "Intègre holyarrs v1.1.4 depuis le Docker Hub officiel"
+descript = "Suite tout-en-un d'automatisation multimédia auto-hébergée remplaçant Sonarr, Radarr, Lidarr, Bazarr, Prowlarr et Seerr dans un seul conteneur léger pour séries, films, musique, sous-titres, demandes et téléchargements."
+release_note = "Intègre HolyArrs v1.4.5 depuis l'image officielle Docker Hub (hub.docker.com)"
+important = "1. S'exécute dans le conteneur Docker holyarrs-outkastm sur le port 6262 (UID/GID 1000:1000)<br/>2. La configuration et les dossiers multimédias persistants (/config, /downloads, /movies, /tv, /music) sont stockés dans le dossier DockerAppData de l'app ; accordez les droits lecture/écriture à UID/GID 1000:1000<br/>3. Ouvrez immédiatement http://NAS_IP:6262 pour créer le compte propriétaire (aucun mot de passe par défaut) et sauvegardez holyarrs.key"
 
 [hu-hu]
 name = "HolyArrs"
 auth = "CoderLuii"
-descript = "Hat alkalmazás egy sorozat megtekintéséhez. Mostantól csak egy. A HolyArrs egy saját tárhelyen futó alkalmazás sorozataidhoz, filmjeidhez és zenéidhez."
-release_note = "Tartalmazza a holyarrs v1.1.4 verzióját a hivatalos Docker Hubról"
+descript = "Minden az egyben, önállóan üzemeltetett média-automatizálási csomag, amely a Sonarr, Radarr, Lidarr, Bazarr, Prowlarr és Seerr alkalmazásokat egyetlen könnyű konténerben váltja ki sorozatokhoz, filmekhez, zenéhez, feliratokhoz, kérésekhez és letöltésekhez."
+release_note = "A hivatalos Docker Hub (hub.docker.com) képfájlból származó HolyArrs v1.4.5 verziót tartalmazza"
+important = "1. A holyarrs-outkastm Docker-konténerként fut a 6262-es porton (UID/GID 1000:1000)<br/>2. A beállítások és médiamappák (/config, /downloads, /movies, /tv, /music) az alkalmazás DockerAppData mappájában tárolódnak; biztosítson írási/olvasási jogosultságot az UID/GID 1000:1000 számára<br/>3. Nyissa meg azonnal a http://NAS_IP:6262 címet a tulajdonosi fiók létrehozásához (nincs alapértelmezett jelszó), és készítsen biztonsági mentést a holyarrs.key fájlról"
 
 [it-it]
 name = "HolyArrs"
 auth = "CoderLuii"
-descript = "Sei app per guardare una serie. Ora ce n'è una sola. HolyArrs è un'app self-hosted per le tue serie, i tuoi film e la tua musica."
-release_note = "Include holyarrs v1.1.4 dal Docker Hub ufficiale"
+descript = "Suite all-in-one self-hosted per l'automazione multimediale che sostituisce Sonarr, Radarr, Lidarr, Bazarr, Prowlarr e Seerr in un unico container leggero per serie TV, film, musica, sottotitoli, richieste e download."
+release_note = "Include HolyArrs v1.4.5 dall'immagine ufficiale Docker Hub (hub.docker.com)"
+important = "1. Viene eseguito come container Docker holyarrs-outkastm sulla porta 6262 (UID/GID 1000:1000)<br/>2. Configurazione e cartelle multimediali persistenti (/config, /downloads, /movies, /tv, /music) sono salvate nella cartella DockerAppData dell'app; concedi permessi di lettura/scrittura a UID/GID 1000:1000<br/>3. Apri subito http://NAS_IP:6262 per creare l'account proprietario (nessuna password predefinita) ed esegui il backup di holyarrs.key"
 
 [ja-jp]
 name = "HolyArrs"
 auth = "CoderLuii"
-descript = "番組を見るのに6つものアプリが必要でした。今はこれ1つ。HolyArrsは、ドラマや映画、音楽を1つにまとめたセルフホスト型アプリです。"
-release_note = "公式Docker Hubのholyarrs v1.1.4を同梱"
+descript = "Sonarr・Radarr・Lidarr・Bazarr・Prowlarr・Seerrを1つの軽量コンテナに統合したセルフホスト型メディア自動化スイート。番組、映画、音楽、字幕、リクエスト、ダウンロードを一元管理します。"
+release_note = "公式 Docker Hub (hub.docker.com) イメージの HolyArrs v1.4.5 を同梱"
+important = "1. Dockerコンテナ holyarrs-outkastm としてポート6262（UID/GID 1000:1000）で動作します<br/>2. 設定とメディアフォルダー（/config、/downloads、/movies、/tv、/music）はアプリのDockerAppDataフォルダーに保存されます。メディアフォルダーへUID/GID 1000:1000の読み書き権限を付与してください<br/>3. すぐに http://NAS_IP:6262 を開いてオーナーアカウントを作成し（初期パスワードなし）、holyarrs.key をバックアップしてください"
 
 [ko-kr]
 name = "HolyArrs"
 auth = "CoderLuii"
-descript = "프로그램 하나를 보기 위해 여섯 개의 앱을 썼습니다. 이제는 하나로 충분합니다. HolyArrs는 드라마, 영화, 음악을 위한 올인원 셀프 호스팅 앱입니다."
-release_note = "공식 Docker Hub의 holyarrs v1.1.4 번들 포함"
+descript = "Sonarr, Radarr, Lidarr, Bazarr, Prowlarr, Seerr를 단일 경량 컨테이너로 대체하는 올인원 셀프 호스팅 미디어 자동화 스위트로 TV 프로그램, 영화, 음악, 자막, 요청 및 다운로드를 관리합니다."
+release_note = "공식 Docker Hub (hub.docker.com) 이미지의 HolyArrs v1.4.5 포함"
+important = "1. 포트 6262(UID/GID 1000:1000)에서 holyarrs-outkastm Docker 컨테이너로 실행됩니다<br/>2. 설정 및 미디어 마운트(/config, /downloads, /movies, /tv, /music)는 앱의 DockerAppData 폴더에 저장되며, 미디어 폴더에 UID/GID 1000:1000 읽기/쓰기 권한을 부여하세요<br/>3. 즉시 http://NAS_IP:6262 에 접속해 소유자 계정을 생성(기본 비밀번호 없음)하고 holyarrs.key 를 백업하세요"
 
 [pl-pl]
 name = "HolyArrs"
 auth = "CoderLuii"
-descript = "Sześć aplikacji do oglądania jednego serialu. Teraz wystarczy jedna. HolyArrs to self-hostowana aplikacja na Twoje seriale, filmy i muzykę."
-release_note = "Zawiera holyarrs v1.1.4 z oficjalnego Docker Hub"
+descript = "Kompleksowy, samodzielnie hostowany pakiet automatyzacji mediów zastępujący Sonarr, Radarr, Lidarr, Bazarr, Prowlarr i Seerr w jednym lekkim kontenerze do seriali, filmów, muzyki, napisów, próśb i pobrań."
+release_note = "Zawiera HolyArrs v1.4.5 z oficjalnego obrazu Docker Hub (hub.docker.com)"
+important = "1. Działa jako kontener Docker holyarrs-outkastm na porcie 6262 (UID/GID 1000:1000)<br/>2. Konfiguracja i foldery mediów (/config, /downloads, /movies, /tv, /music) są zapisywane w folderze DockerAppData aplikacji; nadaj UID/GID 1000:1000 uprawnienia odczytu/zapisu do folderów mediów<br/>3. Otwórz od razu http://NAS_IP:6262, aby utworzyć konto właściciela (brak domyślnego hasła) i wykonaj kopię zapasową holyarrs.key"
 
 [pt-pt]
 name = "HolyArrs"
 auth = "CoderLuii"
-descript = "Seis aplicações para ver uma série. Agora é apenas uma. O HolyArrs é uma aplicação auto-hospedada para as suas séries, filmes e música."
-release_note = "Inclui o holyarrs v1.1.4 do Docker Hub oficial"
+descript = "Suite tudo-em-um de automação multimédia auto-hospedada que substitui Sonarr, Radarr, Lidarr, Bazarr, Prowlarr e Seerr num único contentor leve para séries, filmes, música, legendas, pedidos e transferências."
+release_note = "Inclui HolyArrs v1.4.5 a partir da imagem oficial do Docker Hub (hub.docker.com)"
+important = "1. Executa como contentor Docker holyarrs-outkastm na porta 6262 (UID/GID 1000:1000)<br/>2. A configuração e pastas multimédia persistentes (/config, /downloads, /movies, /tv, /music) são guardadas na pasta DockerAppData da aplicação; conceda permissões de leitura/escrita ao UID/GID 1000:1000<br/>3. Abra imediatamente http://NAS_IP:6262 para criar a conta de proprietário (sem palavra-passe predefinida) e faça cópia de segurança de holyarrs.key"
 
 [ru-ru]
 name = "HolyArrs"
 auth = "CoderLuii"
-descript = "Шесть приложений для просмотра одного сериала. Теперь — только одно. HolyArrs — это единое автономное приложение для ваших сериалов, фильмов и музыки."
-release_note = "Включает holyarrs v1.1.4 из официального Docker Hub"
+descript = "Универсальный самостоятельно размещаемый комплекс автоматизации медиа, заменяющий Sonarr, Radarr, Lidarr, Bazarr, Prowlarr и Seerr в одном лёгком контейнере для сериалов, фильмов, музыки, субтитров, запросов и загрузок."
+release_note = "Включает HolyArrs v1.4.5 из официального образа Docker Hub (hub.docker.com)"
+important = "1. Работает как Docker-контейнер holyarrs-outkastm на порту 6262 (UID/GID 1000:1000)<br/>2. Конфигурация и медиапапки (/config, /downloads, /movies, /tv, /music) хранятся в папке DockerAppData приложения; предоставьте UID/GID 1000:1000 права чтения и записи к медиапапкам<br/>3. Сразу откройте http://NAS_IP:6262, чтобы создать учётную запись владельца (пароля по умолчанию нет), и сохраните резервную копию holyarrs.key"
 
 [tr-tr]
 name = "HolyArrs"
 auth = "CoderLuii"
-descript = "Bir diziyi izlemek için altı farklı uygulama. Artık tek bir uygulama var. HolyArrs; dizileriniz, filmleriniz ve müzikleriniz için kendi sunucunuzda barındırabileceğiniz tek bir uygulamadır."
-release_note = "Resmi Docker Hub'dan holyarrs v1.1.4 sürümünü içerir"
+descript = "Diziler, filmler, müzik, altyazılar, istekler ve indirmeler için Sonarr, Radarr, Lidarr, Bazarr, Prowlarr ve Seerr uygulamalarının yerini tek bir hafif kapsayıcıda alan hepsi bir arada kendi sunucunuzda barındırılan medya otomasyon paketi."
+release_note = "Resmi Docker Hub (hub.docker.com) imajından HolyArrs v1.4.5 sürümünü içerir"
+important = "1. 6262 numaralı bağlantı noktasında holyarrs-outkastm Docker kapsayıcısı olarak çalışır (UID/GID 1000:1000)<br/>2. Kalıcı yapılandırma ve medya klasörleri (/config, /downloads, /movies, /tv, /music) uygulamanın DockerAppData klasöründe saklanır; medya klasörlerinize UID/GID 1000:1000 için okuma/yazma izni verin<br/>3. Varsayılan parola olmadığından sahip hesabını oluşturmak için hemen http://NAS_IP:6262 adresini açın ve holyarrs.key dosyasını yedekleyin"
 
 [zh-cn]
 name = "HolyArrs"
 auth = "CoderLuii"
-descript = "看一部剧曾需要六个应用，现在只需一个。HolyArrs 是一款集剧集、电影和音乐于一体的自托管应用。"
-release_note = "捆绑来自官方 Docker Hub 的 holyarrs v1.1.4"
+descript = "一体化轻量级自托管媒体自动化套件，用单个容器替代 Sonarr、Radarr、Lidarr、Bazarr、Prowlarr 与 Seerr，统一管理剧集、电影、音乐、字幕、求片请求与下载流程。"
+release_note = "打包自官方 Docker Hub (hub.docker.com) 镜像 HolyArrs v1.4.5"
+important = "1. 作为 Docker 容器 holyarrs-outkastm 运行在 6262 端口（UID/GID 1000:1000）<br/>2. 持久化配置与媒体目录（/config、/downloads、/movies、/tv、/music）保存在应用的 DockerAppData 目录中，请为媒体文件夹授予 UID/GID 1000:1000 读写权限<br/>3. 请立即访问 http://NAS_IP:6262 创建管理员账号（无默认密码），并妥善备份 holyarrs.key"
 
 [zh-hk]
 name = "HolyArrs"
 auth = "CoderLuii"
-descript = "睇一套劇曾需要六個應用程式，依家只需一個。HolyArrs 係一款集劇集、電影同音樂於一身嘅自託管應用程式。"
-release_note = "整合來自官方 Docker Hub 的 holyarrs v1.1.4"
+descript = "一體化輕量級自託管媒體自動化套件，以單一容器取代 Sonarr、Radarr、Lidarr、Bazarr、Prowlarr 與 Seerr，統一管理劇集、電影、音樂、字幕、點播請求及下載流程。"
+release_note = "封裝自官方 Docker Hub (hub.docker.com) 映像 HolyArrs v1.4.5"
+important = "1. 作為 Docker 容器 holyarrs-outkastm 運行於 6262 埠（UID/GID 1000:1000）<br/>2. 持久化設定與媒體目錄（/config、/downloads、/movies、/tv、/music）儲存在應用程式的 DockerAppData 資料夾中，請為媒體資料夾授予 UID/GID 1000:1000 讀寫權限<br/>3. 請立即前往 http://NAS_IP:6262 建立擁有者帳號（無預設密碼），並妥善備份 holyarrs.key"
 
 [cs-cz]
 name = "HolyArrs"
 auth = "CoderLuii"
-descript = "Šest aplikací na sledování jednoho seriálu. Teď stačí jedna. HolyArrs je samostatně hostovaná aplikace pro vaše seriály, filmy a hudbu."
-release_note = "Obsahuje holyarrs v1.1.4 z oficiálního Docker Hubu"
+descript = "Kompletní samoobslužně hostovaný balík pro automatizaci médií nahrazující Sonarr, Radarr, Lidarr, Bazarr, Prowlarr a Seerr v jediném lehkém kontejneru pro seriály, filmy, hudbu, titulky, požadavky a stahování."
+release_note = "Obsahuje HolyArrs v1.4.5 z oficiálního obrazu Docker Hub (hub.docker.com)"
+important = "1. Běží jako Docker kontejner holyarrs-outkastm na portu 6262 (UID/GID 1000:1000)<br/>2. Konfigurace a složky médií (/config, /downloads, /movies, /tv, /music) jsou uloženy ve složce DockerAppData aplikace; udělte UID/GID 1000:1000 oprávnění ke čtení a zápisu<br/>3. Ihned otevřete http://NAS_IP:6262 pro vytvoření účtu vlastníka (žádné výchozí heslo) a zálohujte soubor holyarrs.key"
 
 [da-dk]
 name = "HolyArrs"
 auth = "CoderLuii"
-descript = "Seks apps til at se en serie. Nu er der kun én. HolyArrs er én selvhostet app til dine serier, film og musik."
-release_note = "Indeholder holyarrs v1.1.4 fra den officielle Docker Hub"
+descript = "Alt-i-én selvhostet medieautomatiseringspakke, der erstatter Sonarr, Radarr, Lidarr, Bazarr, Prowlarr og Seerr i én letvægtscontainer til serier, film, musik, undertekster, anmodninger og downloads."
+release_note = "Indeholder HolyArrs v1.4.5 fra det officielle Docker Hub (hub.docker.com) image"
+important = "1. Kører som Docker-containeren holyarrs-outkastm på port 6262 (UID/GID 1000:1000)<br/>2. Vedvarende konfiguration og mediemapper (/config, /downloads, /movies, /tv, /music) gemmes i appens DockerAppData-mappe; giv UID/GID 1000:1000 læse-/skriveadgang til dine mediemapper<br/>3. Åbn straks http://NAS_IP:6262 for at oprette ejerkontoen (ingen standardadgangskode) og tag backup af holyarrs.key"
 
 [nl-nl]
 name = "HolyArrs"
 auth = "CoderLuii"
-descript = "Zes apps om een serie te kijken. Nu is het er één. HolyArrs is één zelf-gehoste app voor al je series, films en muziek."
-release_note = "Bevat holyarrs v1.1.4 van de officiële Docker Hub"
+descript = "Alles-in-één zelfgehoste media-automatiseringssuite die Sonarr, Radarr, Lidarr, Bazarr, Prowlarr en Seerr vervangt in één lichtgewicht container voor series, films, muziek, ondertitels, aanvragen en downloads."
+release_note = "Bevat HolyArrs v1.4.5 van de officiële Docker Hub (hub.docker.com) image"
+important = "1. Draait als Docker-container holyarrs-outkastm op poort 6262 (UID/GID 1000:1000)<br/>2. Persistente configuratie en mediamappen (/config, /downloads, /movies, /tv, /music) worden opgeslagen in de DockerAppData-map van de app; geef UID/GID 1000:1000 lees-/schrijfrechten op je mediamappen<br/>3. Open direct http://NAS_IP:6262 om het eigenaarsaccount aan te maken (geen standaardwachtwoord) en maak een back-up van holyarrs.key"
 
 [nb-no]
 name = "HolyArrs"
 auth = "CoderLuii"
-descript = "Seks apper for å se en serie. Nå er det bare én. HolyArrs er én selvhostet app for serier, filmer og musikk."
-release_note = "Inkluderer holyarrs v1.1.4 fra den offisielle Docker Hub"
+descript = "Alt-i-ett selvhostet medieautomatiseringspakke som erstatter Sonarr, Radarr, Lidarr, Bazarr, Prowlarr og Seerr i én lett beholder for serier, filmer, musikk, undertekster, forespørsler og nedlastinger."
+release_note = "Inkluderer HolyArrs v1.4.5 fra offisielt Docker Hub (hub.docker.com) image"
+important = "1. Kjører som Docker-beholderen holyarrs-outkastm på port 6262 (UID/GID 1000:1000)<br/>2. Vedvarende konfigurasjon og mediemapper (/config, /downloads, /movies, /tv, /music) lagres i appens DockerAppData-mappe; gi UID/GID 1000:1000 lese-/skrivetilgang til mediemappene dine<br/>3. Åpne http://NAS_IP:6262 med én gang for å opprette eierkontoen (intet standardpassord) og ta sikkerhetskopi av holyarrs.key"
 
 [sv-se]
 name = "HolyArrs"
 auth = "CoderLuii"
-descript = "Sex appar för att se en serie. Nu är det en. HolyArrs är en egenhostad app för dina serier, filmer och din musik."
-release_note = "Inkluderar holyarrs v1.1.4 från officiella Docker Hub"
+descript = "Allt-i-ett självhostad medieautomatiseringssvit som ersätter Sonarr, Radarr, Lidarr, Bazarr, Prowlarr och Seerr i en enda lättviktskontainer för serier, filmer, musik, undertexter, förfrågningar och nedladdningar."
+release_note = "Innehåller HolyArrs v1.4.5 från den officiella Docker Hub (hub.docker.com) avbildningen"
+important = "1. Körs som Docker-containern holyarrs-outkastm på port 6262 (UID/GID 1000:1000)<br/>2. Beständig konfiguration och mediemappar (/config, /downloads, /movies, /tv, /music) lagras i appens DockerAppData-mapp; ge UID/GID 1000:1000 läs-/skrivrättigheter till dina mediemappar<br/>3. Öppna genast http://NAS_IP:6262 för att skapa ägarkontot (inget standardlösenord) och säkerhetskopiera holyarrs.key"
 
 [el-gr]
 name = "HolyArrs"
 auth = "CoderLuii"
-descript = "Έξι εφαρμογές για να δείτε μια σειρά. Τώρα είναι μία. Το HolyArrs είναι μια αυτοφιλοξενούμενη εφαρμογή για τις σειρές, τις ταινίες και τη μουσική σας."
-release_note = "Περιλαμβάνει το holyarrs v1.1.4 από το επίσημο Docker Hub"
+descript = "Ολοκληρωμένη αυτοφιλοξενούμενη σουίτα αυτοματισμού μέσων που αντικαθιστά τα Sonarr, Radarr, Lidarr, Bazarr, Prowlarr και Seerr σε ένα ελαφρύ κοντέινερ για σειρές, ταινίες, μουσική, υπότιτλους, αιτήματα και λήψεις."
+release_note = "Περιλαμβάνει το HolyArrs v1.4.5 από την επίσημη εικόνα του Docker Hub (hub.docker.com)"
+important = "1. Εκτελείται ως κοντέινερ Docker holyarrs-outkastm στη θύρα 6262 (UID/GID 1000:1000)<br/>2. Οι ρυθμίσεις και οι φάκελοι μέσων (/config, /downloads, /movies, /tv, /music) αποθηκεύονται στον φάκελο DockerAppData της εφαρμογής· δώστε δικαιώματα ανάγνωσης/εγγραφής στο UID/GID 1000:1000<br/>3. Ανοίξτε αμέσως το http://NAS_IP:6262 για να δημιουργήσετε τον λογαριασμό κατόχου (χωρίς προεπιλεγμένο κωδικό) και κρατήστε αντίγραφο ασφαλείας του holyarrs.key"
 
 [ro-ro]
 name = "HolyArrs"
 auth = "CoderLuii"
-descript = "Șase aplicații pentru a urmări un serial. Acum este una singură. HolyArrs este o aplicație auto-găzduită pentru serialele, filmele și muzica ta."
-release_note = "Include holyarrs v1.1.4 de pe Docker Hub oficial"
+descript = "Suită all-in-one de automatizare media auto-găzduită care înlocuiește Sonarr, Radarr, Lidarr, Bazarr, Prowlarr și Seerr într-un singur container ușor pentru seriale, filme, muzică, subtitrări, cereri și descărcări."
+release_note = "Include HolyArrs v1.4.5 din imaginea oficială Docker Hub (hub.docker.com)"
+important = "1. Rulează ca container Docker holyarrs-outkastm pe portul 6262 (UID/GID 1000:1000)<br/>2. Configurația și folderele media persistente (/config, /downloads, /movies, /tv, /music) sunt stocate în folderul DockerAppData al aplicației; acordați permisiuni de citire/scriere pentru UID/GID 1000:1000<br/>3. Deschideți imediat http://NAS_IP:6262 pentru a crea contul de proprietar (fără parolă implicită) și faceți o copie de siguranță pentru holyarrs.key"
 
 [th-th]
 name = "HolyArrs"
 auth = "CoderLuii"
-descript = "เคยต้องใช้หกแอปเพื่อดูซีรีส์เรื่องเดียว ตอนนี้เหลือแค่แอปเดียว HolyArrs คือแอปโฮสต์เองหนึ่งเดียวสำหรับซีรีส์ ภาพยนตร์ และเพลงของคุณ"
-release_note = "รวม holyarrs v1.1.4 จาก Docker Hub อย่างเป็นทางการ"
+descript = "ชุดระบบจัดการสื่ออัตโนมัติแบบครบวงจรที่โฮสต์เอง แทนที่ Sonarr, Radarr, Lidarr, Bazarr, Prowlarr และ Seerr ในคอนเทนเนอร์น้ำหนักเบาเพียงตัวเดียวสำหรับซีรีส์ ภาพยนตร์ เพลง คำบรรยาย คำขอ และการดาวน์โหลด"
+release_note = "รวม HolyArrs v1.4.5 จากอิมเมจ Docker Hub (hub.docker.com) อย่างเป็นทางการ"
+important = "1. ทำงานเป็นคอนเทนเนอร์ Docker holyarrs-outkastm บนพอร์ต 6262 (UID/GID 1000:1000)<br/>2. การตั้งค่าและโฟลเดอร์สื่อ (/config, /downloads, /movies, /tv, /music) จัดเก็บไว้ในโฟลเดอร์ DockerAppData ของแอป โปรดให้สิทธิ์อ่าน/เขียนแก่ UID/GID 1000:1000 สำหรับโฟลเดอร์สื่อของคุณ<br/>3. เปิด http://NAS_IP:6262 ทันทีเพื่อสร้างบัญชีเจ้าของ (ไม่มีรหัสผ่านเริ่มต้น) และสำรองไฟล์ holyarrs.key"
 
 [vi-vn]
 name = "HolyArrs"
 auth = "CoderLuii"
-descript = "Từng cần sáu ứng dụng để xem một bộ phim. Giờ chỉ cần một. HolyArrs là ứng dụng tự lưu trữ tất cả trong một cho phim bộ, phim lẻ và âm nhạc của bạn."
-release_note = "Tích hợp sẵn holyarrs v1.1.4 từ Docker Hub chính thức"
+descript = "Bộ tự động hóa phương tiện tự lưu trữ tất cả trong một thay thế Sonarr, Radarr, Lidarr, Bazarr, Prowlarr và Seerr trong một container gọn nhẹ cho phim bộ, phim lẻ, nhạc, phụ đề, yêu cầu và tải xuống."
+release_note = "Đóng gói HolyArrs v1.4.5 từ image Docker Hub (hub.docker.com) chính thức"
+important = "1. Chạy dưới dạng container Docker holyarrs-outkastm trên cổng 6262 (UID/GID 1000:1000)<br/>2. Cấu hình và thư mục phương tiện (/config, /downloads, /movies, /tv, /music) được lưu trong thư mục DockerAppData của ứng dụng; hãy cấp quyền đọc/ghi cho UID/GID 1000:1000<br/>3. Mở ngay http://NAS_IP:6262 để tạo tài khoản chủ sở hữu (không có mật khẩu mặc định) và sao lưu tệp holyarrs.key"
 
 [id-id]
 name = "HolyArrs"
 auth = "CoderLuii"
-descript = "Enam aplikasi untuk menonton satu acara. Sekarang cukup satu. HolyArrs adalah satu aplikasi self-hosted untuk acara TV, film, dan musik Anda."
-release_note = "Menyertakan holyarrs v1.1.4 dari Docker Hub resmi"
+descript = "Paket otomasi media self-hosted serba ada yang menggantikan Sonarr, Radarr, Lidarr, Bazarr, Prowlarr, dan Seerr dalam satu kontainer ringan untuk serial TV, film, musik, subtitle, permintaan, dan unduhan."
+release_note = "Menyertakan HolyArrs v1.4.5 dari image resmi Docker Hub (hub.docker.com)"
+important = "1. Berjalan sebagai kontainer Docker holyarrs-outkastm pada port 6262 (UID/GID 1000:1000)<br/>2. Konfigurasi dan folder media persisten (/config, /downloads, /movies, /tv, /music) disimpan di folder DockerAppData aplikasi; berikan izin baca/tulis kepada UID/GID 1000:1000 pada folder media Anda<br/>3. Segera buka http://NAS_IP:6262 untuk membuat akun pemilik (tidak ada kata sandi bawaan) dan cadangkan holyarrs.key"
 
 [ar-sa]
 name = "HolyArrs"
 auth = "CoderLuii"
-descript = "ستة تطبيقات لمشاهدة مسلسل واحد. الآن أصبح تطبيقاً واحداً. HolyArrs هو تطبيق واحد مستضاف ذاتياً لمسلسلاتك وأفلامك وموسيقاك."
-release_note = "يتضمن holyarrs v1.1.4 من Docker Hub الرسمي"
+descript = "حزمة أتمتة وسائط متكاملة مستضافة ذاتياً تحل محل Sonarr وRadarr وLidarr وBazarr وProwlarr وSeerr في حاوية واحدة خفيفة للمسلسلات والأفلام والموسيقى والترجمات والطلبات والتنزيلات."
+release_note = "يتضمن HolyArrs v1.4.5 من صورة Docker Hub (hub.docker.com) الرسمية"
+important = "1. يعمل كحاوية Docker باسم holyarrs-outkastm على المنفذ 6262 (UID/GID 1000:1000)<br/>2. تُحفظ الإعدادات ومجلدات الوسائط (/config و/downloads و/movies و/tv و/music) في مجلد DockerAppData الخاص بالتطبيق؛ امنح UID/GID 1000:1000 صلاحيات القراءة والكتابة لمجلدات الوسائط<br/>3. افتح http://NAS_IP:6262 فوراً لإنشاء حساب المالك (لا توجد كلمة مرور افتراضية) واحتفظ بنسخة احتياطية من holyarrs.key"
 
 [he-il]
 name = "HolyArrs"
 auth = "CoderLuii"
-descript = "שש אפליקציות כדי לצפות בסדרה. עכשיו יש רק אחת. HolyArrs היא אפליקציה אחת באירוח עצמי עבור הסדרות, הסרטים והמוזיקה שלך."
-release_note = "כולל את holyarrs v1.1.4 מ-Docker Hub הרשמי"
+descript = "חבילת אוטומציית מדיה משולבת באירוח עצמי המחליפה את Sonarr, Radarr, Lidarr, Bazarr, Prowlarr ו-Seerr במכולה קלת משקל אחת לסדרות, סרטים, מוזיקה, כתוביות, בקשות והורדות."
+release_note = "כולל את HolyArrs v1.4.5 מתמונת Docker Hub (hub.docker.com) הרשמית"
+important = "1. פועל כמכולת Docker בשם holyarrs-outkastm בפורט 6262 (UID/GID 1000:1000)<br/>2. ההגדרות ותיקיות המדיה (/config, /downloads, /movies, /tv, /music) נשמרות בתיקיית DockerAppData של האפליקציה; הענק ל-UID/GID 1000:1000 הרשאות קריאה וכתיבה לתיקיות המדיה<br/>3. פתח מיד את http://NAS_IP:6262 ליצירת חשבון הבעלים (ללא סיסמת ברירת מחדל) וגבה את holyarrs.key"
